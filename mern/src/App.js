@@ -8,8 +8,8 @@ import Button from '@mui/material/Button';
 import Paper from '@mui/material/Paper';
 import HttpsIcon from '@mui/icons-material/Https';
 import OrderTracking from "./OrderTracking";
-import MongoData from "./MongoData";
-import DataSharing from "./DataSharing";
+// import MongoData from "./MongoData";
+// import DataSharing from "./DataSharing";
 
 
 
